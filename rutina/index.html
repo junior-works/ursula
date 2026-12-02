@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mis rutinas: pierna, abdomen, glúteo y movilidad · Úrsula Roig</title>
-<meta name="description" content="Mis rutinas: la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
+<meta name="description" content="Mis rutinas: bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f1e9;--card:#fffdf9;--ink:#342822;--muted:#6f5d52;--sea:#b0785c;--line:#e6d9c8;--tint:#f1e5d8;--chip:#2a221d}
@@ -31,7 +31,16 @@ h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px;m
 <a class="back" href="/">← Volver</a>
 <h1>Mis <em>rutinas</em> 💪</h1>
 <p class="lead">Todas las rutinas de mis reels, de la más nueva a la más antigua. Cada ejercicio con su vídeo, las series y la técnica. Guárdalas para tu próximo entreno 💪</p>
-<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">La rutina de Norma · Día 1</h3>
+<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Bici fija en casa · 10 minutos</h3>
+<p class="lead">Mi bici de las mañanas: 10 minutos que se pasan sufriendo… y el mejor trago de agua del día 💧🚴‍♀️</p></div>
+<div class="grid" id="bf"></div>
+<div class="plan">
+<div><b>0 – 2 min</b>calentamiento: resistencia baja y ritmo cómodo</div>
+<div><b>2 – 8 min</b>3 rondas de 1 min fuerte + 1 min suave</div>
+<div><b>8 – 10 min</b>vuelta a la calma: resistencia baja y respira</div>
+<div><b>Cuándo subir</b>cuando te salga fácil, haz 4 rondas o sube la resistencia en el minuto fuerte</div>
+</div>
+<div class="sec"><h3 style="margin:0">La rutina de Norma · Día 1</h3>
 <p class="lead">Mi amiga Norma empieza de cero y yo la entreno. Día 1: un solo ejercicio, para aprender a activar el glúteo. Si tú también empiezas, empieza con ella 🐸</p></div>
 <div class="grid" id="nr"></div>
 <div class="plan">
@@ -152,6 +161,7 @@ const AB=[
 document.getElementById('ab').innerHTML=AB.map((e,i)=>`<article class="ex a"><video src="v/a${i+1}.mp4" poster="v/a${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/az${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 
 const card=(id,list,pre,zp)=>{document.getElementById(id).innerHTML=list.map((e,i)=>`<article class="ex"><video src="v/${pre}${i+1}.mp4" poster="v/${pre}${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div>${zp&&e[3]?`<div class="zona" title="Zona que trabaja"><img src="v/${e[3]}.png" alt="Zona que trabaja"></div>`:''}</div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('')};
+card('bf',[['Intervalos en bici fija','10 min · cardio y piernas',['Sillín a la altura de la cadera: con el pedal abajo, la rodilla casi estirada.','En el minuto fuerte sube la resistencia: te tiene que costar hablar. Puedes ponerte de pie sobre los pedales.','En el minuto suave, siéntate, baja la resistencia y sigue pedaleando sin parar.','Ten el agua a mano 💧']]],'b');
 card('nr',[['Puente de glúteo','3 × 12 · glúteo',['Tumbada boca arriba, rodillas flexionadas y pies apoyados a la anchura de la cadera.','Brazos estirados a los lados del cuerpo, con las palmas en el suelo.','Sube la cadera empujando con los talones, aprieta el glúteo arriba y baja despacio.']]],'n');
 card('un',[['Cuadrupedia a cobra','3 × 15 principiante · 3 × 30 avanzada',['A cuatro apoyos: manos bajo los hombros y rodillas bajo la cadera.','Lleva la cadera atrás hacia los talones con los brazos estirados.','Desliza el pecho hacia delante cerca del suelo y sube a cobra con los brazos estirados; vuelve atrás y repite sin parar.']]],'t');
 card('km',[
