@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mis rutinas: pierna, abdomen, glúteo y movilidad · Úrsula Roig</title>
-<meta name="description" content="Mis rutinas: bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
+<meta name="description" content="Mis rutinas: pierna en casa con mancuernas, abdomen en la esterilla, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f1e9;--card:#fffdf9;--ink:#342822;--muted:#6f5d52;--sea:#b0785c;--line:#e6d9c8;--tint:#f1e5d8;--chip:#2a221d}
@@ -31,7 +31,25 @@ h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px;m
 <a class="back" href="/">← Volver</a>
 <h1>Mis <em>rutinas</em> 💪</h1>
 <p class="lead">Todas las rutinas de mis reels, de la más nueva a la más antigua. Cada ejercicio con su vídeo, las series y la técnica. Guárdalas para tu próximo entreno 💪</p>
-<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Bici fija en casa · 10 minutos</h3>
+<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Abdomen en la esterilla · 4 ejercicios</h3>
+<p class="lead">Solo necesitas una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 🔥</p></div>
+<div class="grid" id="ae"></div>
+<div class="plan">
+<div><b>Series</b>3 × 12 de cada ejercicio (en la bicicleta, 12 por lado)</div>
+<div><b>Descanso</b>60 s entre series</div>
+<div><b>Respiración</b>suelta el aire al hacer el esfuerzo y no aguantes la respiración</div>
+<div><b>Si te cuesta</b>haz menos repeticiones o apoya los pies un momento entre una y otra</div>
+</div>
+<div class="sec"><h3 style="margin:0">Pierna en casa con mancuernas · 4 ejercicios</h3>
+<p class="lead">Solo un par de mancuernas y una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 🔥</p></div>
+<div class="grid" id="pi"></div>
+<div class="plan">
+<div><b>Series</b>3 × 12 de cada ejercicio</div>
+<div><b>Descanso</b>60–90 s entre series</div>
+<div><b>Ritmo</b>baja despacio, en 2 o 3 segundos, y sube con control</div>
+<div><b>Peso</b>el que te deje hacer las últimas 2 repeticiones con esfuerzo, sin perder la técnica</div>
+</div>
+<div class="sec"><h3 style="margin:0">Bici fija en casa · 10 minutos</h3>
 <p class="lead">Mi bici de las mañanas: 10 minutos que se pasan sufriendo… y el mejor trago de agua del día 💧🚴‍♀️</p></div>
 <div class="grid" id="bf"></div>
 <div class="plan">
@@ -137,6 +155,20 @@ const E=[
 ['Sentadilla al banco en B-stance','una',['De espaldas al banco, el peso en la pierna de delante y la de atrás de apoyo.','Baja llevando la cadera atrás hasta rozar el banco, sin sentarte.','Sube empujando con el talón de delante.']],
 ];
 document.getElementById('g').innerHTML=E.map((e,i)=>`<article class="ex"><video src="v/e${i+1}.mp4" poster="v/e${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]==='dos'?'A dos piernas · 3 × 12–15':'A una pierna · 3 × 10–12 por lado'}</span></div><div class="zona" title="Zona que trabaja"><img src="v/z${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
+const AE=[
+['Elevación de piernas','3 × 12 · abdomen',['Sentada, con el tronco inclinado hacia atrás y las manos apoyadas detrás en la esterilla.','Sube las dos piernas juntas y estiradas todo lo que puedas controlar.','Baja despacio sin apoyar los pies. Si notas la zona lumbar, dobla un poco las rodillas.']],
+['Bicicleta','3 × 12 por lado · abdomen y oblicuos',['Sentada e inclinada hacia atrás, con las manos detrás de la cabeza y los pies en el aire.','Lleva una rodilla al pecho y gira el tronco hacia ella mientras estiras la otra pierna.','Cambia de lado despacio y sin tirar del cuello.']],
+['Rodillas al pecho','3 × 12 · abdomen',['La misma postura del primero: tronco atrás y manos apoyadas en la esterilla.','Con las piernas juntas, dobla las rodillas y llévalas al pecho.','Estíralas otra vez sin que los pies toquen el suelo.']],
+['Abdominal completo','3 × 12 · abdomen',['Tumbada, con los brazos hacia atrás y las piernas estiradas en el aire.','Sube el tronco y recoge las rodillas a la vez, hasta cogerte las piernas.','Suelta y vuelve despacio a estirarte, sin dejarte caer.']],
+];
+document.getElementById('ae').innerHTML=AE.map((e,i)=>`<article class="ex w"><video src="v/ae${i+1}.mp4" poster="v/ae${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/aez${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
+const PI=[
+['Sentadilla profunda','3 × 12 · cuádriceps',['Pies a la anchura de la cadera y una mancuerna sujeta con las dos manos, cerca del pecho.','Baja la cadera todo lo que puedas sin despegar los talones ni redondear la espalda.','Sube empujando el suelo; si te cuesta bajar tanto, quédate a la altura de las rodillas.']],
+['Peso muerto rumano','3 × 12 · isquios',['Una mancuerna en cada mano y las rodillas un poco flexionadas.','Lleva la cadera atrás con la espalda recta y las mancuernas cerca de las piernas, hasta media pantorrilla.','Sube llevando la cadera hacia delante, sin tirar con los brazos.']],
+['Sentadilla de rodillas','3 × 12 · glúteo',['De rodillas en la esterilla, con una mancuerna apoyada en cada hombro.','Lleva la cadera hacia los talones, con el tronco un poco inclinado y la espalda recta.','Sube empujando la cadera hacia delante. Si te molestan las rodillas, dobla la esterilla.']],
+['Elevación de talones en media sentadilla','3 × 12 · pantorrillas',['Baja a media sentadilla y quédate ahí, con la mancuerna sujeta con las dos manos.','Sube los dos talones todo lo que puedas sin estirar las piernas.','Baja los talones despacio hasta apoyarlos.']],
+];
+document.getElementById('pi').innerHTML=PI.map((e,i)=>`<article class="ex w"><video src="v/pi${i+1}.mp4" poster="v/pi${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/piz${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 const S=[
 ['Patada en diagonal','3 × 12 por pierna',['A cuatro apoyos: manos bajo los hombros y rodillas bajo la cadera.','Lleva la pierna estirada hacia atrás y un poco hacia fuera, en diagonal.','Sube hasta la altura de la cadera sin girar el tronco y baja controlando.']],
 ['Elevación de cadera de rodillas','3 × 12',['De rodillas, sentada sobre los talones y con las manos juntas en el pecho.','Empuja la cadera hacia delante hasta quedar erguida, apretando el glúteo.','Vuelve a sentarte despacio, con la espalda recta.']],
