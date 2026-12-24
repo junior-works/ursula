@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mis rutinas: pierna, abdomen, glúteo y movilidad · Úrsula Roig</title>
-<meta name="description" content="Mis rutinas: pierna en casa con mancuernas, abdomen en la esterilla, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
+<meta name="description" content="Mis rutinas: pierna en casa con mancuernas, abdomen en la esterilla, glúteo con un sofá, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f1e9;--card:#fffdf9;--ink:#342822;--muted:#6f5d52;--sea:#b0785c;--line:#e6d9c8;--tint:#f1e5d8;--chip:#2a221d}
@@ -48,6 +48,15 @@ h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px;m
 <div><b>Descanso</b>60–90 s entre series</div>
 <div><b>Ritmo</b>baja despacio, en 2 o 3 segundos, y sube con control</div>
 <div><b>Peso</b>el que te deje hacer las últimas 2 repeticiones con esfuerzo, sin perder la técnica</div>
+</div>
+<div class="sec"><h3 style="margin:0">Glúteo con un sofá · 4 ejercicios</h3>
+<p class="lead">Sin gym y sin pesas: solo tu sofá y una alfombra o esterilla. Los 4 ejercicios del reel, con la técnica de cada uno 🛋️🍑</p></div>
+<div class="grid" id="so"></div>
+<div class="plan">
+<div><b>Series</b>3 × 12 en los puentes · 3 × 12 por pierna en las patadas</div>
+<div><b>Descanso</b>60 s entre series</div>
+<div><b>Ritmo</b>sube en 1 segundo, aprieta arriba y baja en 2</div>
+<div><b>Antes de empezar</b>pega el sofá a la pared para que no se mueva</div>
 </div>
 <div class="sec"><h3 style="margin:0">Bici fija en casa · 10 minutos</h3>
 <p class="lead">Mi bici de las mañanas: 10 minutos que se pasan sufriendo… y el mejor trago de agua del día 💧🚴‍♀️</p></div>
@@ -155,6 +164,13 @@ const E=[
 ['Sentadilla al banco en B-stance','una',['De espaldas al banco, el peso en la pierna de delante y la de atrás de apoyo.','Baja llevando la cadera atrás hasta rozar el banco, sin sentarte.','Sube empujando con el talón de delante.']],
 ];
 document.getElementById('g').innerHTML=E.map((e,i)=>`<article class="ex"><video src="v/e${i+1}.mp4" poster="v/e${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]==='dos'?'A dos piernas · 3 × 12–15':'A una pierna · 3 × 10–12 por lado'}</span></div><div class="zona" title="Zona que trabaja"><img src="v/z${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
+const SO=[
+['Patada atrás','3 × 12 por pierna · glúteo',['De rodillas, con los antebrazos apoyados en el sofá.','Con la rodilla doblada, sube una pierna hacia atrás llevando el pie al techo.','Aprieta arriba y baja despacio, sin arquear la zona lumbar.']],
+['Puente con los pies en el sofá','3 × 12 · glúteo',['Tumbada boca arriba, con los pies apoyados en el sofá y los brazos a los lados.','Empuja con los talones y sube la cadera hasta alinearla con rodillas y hombros.','Aprieta el glúteo un segundo y baja controlando.']],
+['Patada lateral','3 × 12 por pierna · glúteo y costado',['La misma postura de la primera: de rodillas, con los antebrazos en el sofá.','Con la rodilla doblada, ábrela hacia el lado. Aquí el pie no va hacia el techo.','Mantén la cadera lo más quieta que puedas y baja despacio.']],
+['Puente rana','3 × 12 · glúteo',['Tumbada boca arriba, con las plantas de los pies juntas sobre el sofá y las rodillas abiertas.','Sube la cadera apretando el glúteo, sin cerrar las rodillas.','Baja despacio; si te molesta la cadera, abre menos las rodillas.']],
+];
+document.getElementById('so').innerHTML=SO.map((e,i)=>`<article class="ex w"><video src="v/so${i+1}.mp4" poster="v/so${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/soz${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 const AE=[
 ['Elevación de piernas','3 × 12 · abdomen',['Sentada, con el tronco inclinado hacia atrás y las manos apoyadas detrás en la esterilla.','Sube las dos piernas juntas y estiradas todo lo que puedas controlar.','Baja despacio sin apoyar los pies. Si notas la zona lumbar, dobla un poco las rodillas.']],
 ['Bicicleta','3 × 12 por lado · abdomen y oblicuos',['Sentada e inclinada hacia atrás, con las manos detrás de la cabeza y los pies en el aire.','Lleva una rodilla al pecho y gira el tronco hacia ella mientras estiras la otra pierna.','Cambia de lado despacio y sin tirar del cuello.']],
