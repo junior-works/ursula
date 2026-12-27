@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mis rutinas: pierna, abdomen, glúteo y movilidad · Úrsula Roig</title>
-<meta name="description" content="Mis rutinas: pierna en casa con mancuernas, abdomen en la esterilla, glúteo con un sofá, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
+<title>Mis rutinas: glúteo, abdomen, pierna y movilidad · Úrsula Roig</title>
+<meta name="description" content="Mis rutinas: glúteo en casa con un sofá, abdomen en la esterilla, pierna en casa con mancuernas, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f1e9;--card:#fffdf9;--ink:#342822;--muted:#6f5d52;--sea:#b0785c;--line:#e6d9c8;--tint:#f1e5d8;--chip:#2a221d}
@@ -31,7 +31,16 @@ h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px;m
 <a class="back" href="/">← Volver</a>
 <h1>Mis <em>rutinas</em> 💪</h1>
 <p class="lead">Todas las rutinas de mis reels, de la más nueva a la más antigua. Cada ejercicio con su vídeo, las series y la técnica. Guárdalas para tu próximo entreno 💪</p>
-<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Abdomen en la esterilla · 4 ejercicios</h3>
+<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Glúteo en casa con un sofá · rutina 2</h3>
+<p class="lead">Sin gym y sin pesas: solo tu sofá y una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 🛋️🍑</p></div>
+<div class="grid" id="sg"></div>
+<div class="plan">
+<div><b>Series</b>3 × 12 en el puente · 3 × 12 por lado en los otros tres</div>
+<div><b>Descanso</b>60 s entre series</div>
+<div><b>Ritmo</b>sube en 1 segundo, aprieta arriba y baja en 2</div>
+<div><b>Antes de empezar</b>pega el sofá a la pared para que no se mueva</div>
+</div>
+<div class="sec"><h3 style="margin:0">Abdomen en la esterilla · 4 ejercicios</h3>
 <p class="lead">Solo necesitas una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 🔥</p></div>
 <div class="grid" id="ae"></div>
 <div class="plan">
@@ -164,6 +173,13 @@ const E=[
 ['Sentadilla al banco en B-stance','una',['De espaldas al banco, el peso en la pierna de delante y la de atrás de apoyo.','Baja llevando la cadera atrás hasta rozar el banco, sin sentarte.','Sube empujando con el talón de delante.']],
 ];
 document.getElementById('g').innerHTML=E.map((e,i)=>`<article class="ex"><video src="v/e${i+1}.mp4" poster="v/e${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]==='dos'?'A dos piernas · 3 × 12–15':'A una pierna · 3 × 10–12 por lado'}</span></div><div class="zona" title="Zona que trabaja"><img src="v/z${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
+const SG=[
+['Patada atrás con la pierna estirada','3 × 12 por lado · glúteo',['De rodillas, con los antebrazos apoyados en el sofá.','Lleva una pierna hacia atrás y arriba hasta estirarla del todo, un poco por encima de la cadera.','Aprieta el glúteo arriba y baja despacio, sin arquear la zona lumbar.']],
+['Puente con los pies en el sofá','3 × 12 · glúteo',['Tumbada boca arriba, con los pies apoyados en el sofá y los brazos a los lados.','Empuja con los talones y sube la cadera hasta alinearla con rodillas y hombros.','Aprieta el glúteo un segundo y baja controlando.']],
+['Zancada búlgara en el sofá','3 × 12 por lado · glúteo y cuádriceps',['De espaldas al sofá, con el empeine del pie de atrás apoyado en el asiento.','Baja recta hasta que el muslo de delante quede paralelo al suelo, con el tronco un poco inclinado.','Sube empujando con el talón de delante. Si pierdes el equilibrio, apoya una mano en una silla.']],
+['Elevación de pierna de lado','3 × 12 por lado · costado del glúteo',['Tumbada de lado en la esterilla, con la cabeza sobre el brazo de abajo, la rodilla de abajo doblada y la mano de arriba en la cadera.','Sube la pierna de arriba estirada, en línea con el cuerpo: hacia el lado, nunca hacia delante. No hace falta pasar de unos 45 grados.','Mantén una cadera encima de la otra, sin girar la rodilla hacia el techo, y baja despacio.']],
+];
+document.getElementById('sg').innerHTML=SG.map((e,i)=>`<article class="ex w"><video src="v/sg${i+1}.mp4" poster="v/sg${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/sgz${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 const SO=[
 ['Patada atrás','3 × 12 por pierna · glúteo',['De rodillas, con los antebrazos apoyados en el sofá.','Con la rodilla doblada, sube una pierna hacia atrás llevando el pie al techo.','Aprieta arriba y baja despacio, sin arquear la zona lumbar.']],
 ['Puente con los pies en el sofá','3 × 12 · glúteo',['Tumbada boca arriba, con los pies apoyados en el sofá y los brazos a los lados.','Empuja con los talones y sube la cadera hasta alinearla con rodillas y hombros.','Aprieta el glúteo un segundo y baja controlando.']],
