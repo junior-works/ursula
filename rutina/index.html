@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mis rutinas: glúteo, abdomen, pierna y movilidad · Úrsula Roig</title>
-<meta name="description" content="Mis rutinas: glúteo en casa con un sofá, abdomen en la esterilla, pierna en casa con mancuernas, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
+<title>Mis rutinas: espalda y brazos, glúteo, abdomen, pierna y movilidad · Úrsula Roig</title>
+<meta name="description" content="Mis rutinas: espalda y brazos en casa con mancuernas, glúteo en casa con un sofá, abdomen en la esterilla, pierna en casa con mancuernas, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f1e9;--card:#fffdf9;--ink:#342822;--muted:#6f5d52;--sea:#b0785c;--line:#e6d9c8;--tint:#f1e5d8;--chip:#2a221d}
@@ -31,7 +31,16 @@ h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px;m
 <a class="back" href="/">← Volver</a>
 <h1>Mis <em>rutinas</em> 💪</h1>
 <p class="lead">Todas las rutinas de mis reels, de la más nueva a la más antigua. Cada ejercicio con su vídeo, las series y la técnica. Guárdalas para tu próximo entreno 💪</p>
-<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Glúteo en casa con un sofá · rutina 2</h3>
+<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Espalda y brazos en casa con mancuernas</h3>
+<p class="lead">Solo un par de mancuernas y una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 💪</p></div>
+<div class="grid" id="be"></div>
+<div class="plan">
+<div><b>Series</b>3 × 12 de cada ejercicio (en el remo en plancha, 12 por lado)</div>
+<div><b>Descanso</b>60–90 s entre series</div>
+<div><b>Ritmo</b>sube con control y baja despacio, en 2 o 3 segundos</div>
+<div><b>Peso</b>en las aperturas, menos que en los remos; si no puedes mantener la espalda recta, baja el peso</div>
+</div>
+<div class="sec"><h3 style="margin:0">Glúteo en casa con un sofá · rutina 2</h3>
 <p class="lead">Sin gym y sin pesas: solo tu sofá y una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 🛋️🍑</p></div>
 <div class="grid" id="sg"></div>
 <div class="plan">
@@ -179,6 +188,12 @@ const SG=[
 ['Zancada búlgara en el sofá','3 × 12 por lado · glúteo y cuádriceps',['De espaldas al sofá, con el empeine del pie de atrás apoyado en el asiento.','Baja recta hasta que el muslo de delante quede paralelo al suelo, con el tronco un poco inclinado.','Sube empujando con el talón de delante. Si pierdes el equilibrio, apoya una mano en una silla.']],
 ['Elevación de pierna de lado','3 × 12 por lado · costado del glúteo',['Tumbada de lado en la esterilla, con la cabeza sobre el brazo de abajo, la rodilla de abajo doblada y la mano de arriba en la cadera.','Sube la pierna de arriba estirada, en línea con el cuerpo: hacia el lado, nunca hacia delante. No hace falta pasar de unos 45 grados.','Mantén una cadera encima de la otra, sin girar la rodilla hacia el techo, y baja despacio.']],
 ];
+const BE=[
+['Remo inclinado con mancuernas','Espalda',['De pie, rodillas un poco flexionadas y cadera atrás. La espalda va recta de principio a fin','Lleva los codos hacia atrás, cerca del cuerpo, hasta que las mancuernas lleguen a la cintura','Baja despacio hasta estirar los brazos, sin mover el tronco','Si te molesta la zona lumbar, para y prueba con menos peso']],
+['Aperturas inclinadas con mancuernas','Hombro por detrás y espalda alta',['Misma postura: cadera atrás, espalda recta y brazos colgando','Abre los brazos hacia los lados, casi estirados, hasta la altura de los hombros. No subas más','Baja despacio por el mismo camino, sin balancearte','Aquí se usa poco peso']],
+['Remo en plancha','Espalda y abdomen',['Plancha con las manos sobre las mancuernas y los hombros encima de las manos. Mejor hexagonales, para que no rueden','Sube una mancuerna hasta la cintura con el codo pegado al cuerpo','La cadera no gira ni se hunde: aprieta abdomen y glúteos','Separa más los pies si pierdes el equilibrio. 12 por lado']],
+['Flexiones','Pecho, hombro y tríceps',['Manos apoyadas un poco más abiertas que los hombros y cuerpo recto de la cabeza a los talones','Baja en bloque hasta que el pecho quede cerca de la esterilla. Los codos van en diagonal hacia atrás, no abiertos en cruz','Empuja el suelo y sube sin que la cadera se quede abajo','Si aún no te salen completas, apoya las rodillas']]];
+document.getElementById('be').innerHTML=BE.map((e,i)=>`<article class="ex w"><video src="v/be${i+1}.mp4" poster="v/be${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/bez${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 document.getElementById('sg').innerHTML=SG.map((e,i)=>`<article class="ex w"><video src="v/sg${i+1}.mp4" poster="v/sg${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/sgz${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 const SO=[
 ['Patada atrás','3 × 12 por pierna · glúteo',['De rodillas, con los antebrazos apoyados en el sofá.','Con la rodilla doblada, sube una pierna hacia atrás llevando el pie al techo.','Aprieta arriba y baja despacio, sin arquear la zona lumbar.']],
