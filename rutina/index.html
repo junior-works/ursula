@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mis rutinas: espalda y brazos, glúteo, abdomen, pierna y movilidad · Úrsula Roig</title>
-<meta name="description" content="Mis rutinas: espalda y brazos en casa con mancuernas, glúteo en casa con un sofá, abdomen en la esterilla, pierna en casa con mancuernas, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
+<title>Mis rutinas: pierna y glúteo con una mancuerna, espalda y brazos, glúteo, abdomen, pierna y movilidad · Úrsula Roig</title>
+<meta name="description" content="Mis rutinas: pierna y glúteo en casa con una mancuerna, espalda y brazos en casa con mancuernas, glúteo en casa con un sofá, abdomen en la esterilla, pierna en casa con mancuernas, bici fija en casa, la rutina de Norma, un solo movimiento, pierna con una mancuerna, abdomen con una pared, un problema una solución, movilidad de cadera, abdomen en casa y glúteo, con series, repeticiones y técnica.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f7f1e9;--card:#fffdf9;--ink:#342822;--muted:#6f5d52;--sea:#b0785c;--line:#e6d9c8;--tint:#f1e5d8;--chip:#2a221d}
@@ -31,7 +31,16 @@ h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px;m
 <a class="back" href="/">← Volver</a>
 <h1>Mis <em>rutinas</em> 💪</h1>
 <p class="lead">Todas las rutinas de mis reels, de la más nueva a la más antigua. Cada ejercicio con su vídeo, las series y la técnica. Guárdalas para tu próximo entreno 💪</p>
-<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Espalda y brazos en casa con mancuernas</h3>
+<div class="sec"><span class="new">Nuevo</span><h3 style="margin:0">Pierna y glúteo en casa con una mancuerna</h3>
+<p class="lead">Una sola mancuerna y una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 🔥</p></div>
+<div class="grid" id="pd"></div>
+<div class="plan">
+<div><b>Series</b>3 × 12 de cada ejercicio (en las dos zancadas, 12 por lado)</div>
+<div><b>Descanso</b>60–90 s entre series</div>
+<div><b>Ritmo</b>baja despacio, en 2 o 3 segundos, y sube con control</div>
+<div><b>Peso</b>en el curl, menos que en las sentadillas: la mancuerna va entre los pies y tienes que sujetarla bien</div>
+</div>
+<div class="sec"><h3 style="margin:0">Espalda y brazos en casa con mancuernas</h3>
 <p class="lead">Solo un par de mancuernas y una esterilla. Los mismos 4 ejercicios del reel, con la técnica de cada uno 💪</p></div>
 <div class="grid" id="be"></div>
 <div class="plan">
@@ -193,6 +202,12 @@ const BE=[
 ['Aperturas inclinadas con mancuernas','Hombro por detrás y espalda alta',['Misma postura: cadera atrás, espalda recta y brazos colgando','Abre los brazos hacia los lados, casi estirados, hasta la altura de los hombros. No subas más','Baja despacio por el mismo camino, sin balancearte','Aquí se usa poco peso']],
 ['Remo en plancha','Espalda y abdomen',['Plancha con las manos sobre las mancuernas y los hombros encima de las manos. Mejor hexagonales, para que no rueden','Sube una mancuerna hasta la cintura con el codo pegado al cuerpo','La cadera no gira ni se hunde: aprieta abdomen y glúteos','Separa más los pies si pierdes el equilibrio. 12 por lado']],
 ['Flexiones','Pecho, hombro y tríceps',['Manos apoyadas un poco más abiertas que los hombros y cuerpo recto de la cabeza a los talones','Baja en bloque hasta que el pecho quede cerca de la esterilla. Los codos van en diagonal hacia atrás, no abiertos en cruz','Empuja el suelo y sube sin que la cadera se quede abajo','Si aún no te salen completas, apoya las rodillas']]];
+const PD=[
+['Sentadilla sumo con mancuerna','Cuádriceps, aductores y glúteo',['Pies bastante más abiertos que los hombros y puntas hacia fuera. La mancuerna, en vertical, pegada al pecho','Baja la cadera recta hasta que los muslos queden más o menos paralelos al suelo','Las rodillas van hacia donde miran las puntas de los pies, no hacia dentro','Pecho alto y talones apoyados todo el tiempo']],
+['Zancada estática con mancuerna','Cuádriceps y glúteo',['Un pie delante, entero en el suelo, y el otro atrás, apoyado en la punta. Los pies no se mueven en toda la serie','La mancuerna cuelga del lado de la pierna de atrás; la otra mano, en la cintura','Baja recto hasta que la rodilla de atrás casi toque la esterilla. El pecho se inclina un poco hacia delante, con la espalda recta','Sube empujando con el pie de delante. 12 por lado']],
+['Zancada lateral con mancuerna','Glúteo, cuádriceps y aductores',['Piernas muy abiertas y la mancuerna en una mano. Los pies no se mueven','Dobla la rodilla del lado contrario a la mancuerna y lleva la cadera atrás y hacia ese lado; la otra pierna queda estirada','La mancuerna baja hacia el pie de la pierna doblada, con la espalda recta','Empuja con ese pie para volver al centro. 12 por lado']],
+['Curl femoral tumbada con mancuerna','Parte de atrás del muslo',['Boca abajo, apoyada en los antebrazos, con la mancuerna bien sujeta entre los pies','Dobla las rodillas hasta que las piernas queden en vertical','Baja despacio hasta casi estirarlas, sin apoyar los pies','La cadera no se despega de la esterilla. Si te molesta la zona lumbar, apoya el pecho y la cabeza']]];
+document.getElementById('pd').innerHTML=PD.map((e,i)=>`<article class="ex w"><video src="v/pd${i+1}.mp4" poster="v/pd${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/pdz${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 document.getElementById('be').innerHTML=BE.map((e,i)=>`<article class="ex w"><video src="v/be${i+1}.mp4" poster="v/be${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/bez${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 document.getElementById('sg').innerHTML=SG.map((e,i)=>`<article class="ex w"><video src="v/sg${i+1}.mp4" poster="v/sg${i+1}.jpg" muted loop playsinline autoplay preload="none"></video><div class="body"><div class="top"><div><div class="num">${String(i+1).padStart(2,'0')}</div><h2>${e[0]}</h2><span class="tag">${e[1]}</span></div><div class="zona" title="Zona que trabaja"><img src="v/sgz${i+1}.png" alt="Zona que trabaja"></div></div><ul>${e[2].map(t=>`<li>${t}</li>`).join('')}</ul></div></article>`).join('');
 const SO=[
